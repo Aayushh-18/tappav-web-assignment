@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TappAV | Premium Home Cinema</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #050505; color: white; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .hero-bg { 
+            background: linear-gradient(to bottom, rgba(5,5,5,0.2), #050505), 
+            url('https://images.unsplash.com/photo-1593359677773-99933089d443?q=80&w=2070&auto=format&fit=crop'); 
+            background-size: cover; background-position: center; 
+        }
+    </style>
+</head>
+<body>
+    <nav class="fixed w-full z-50 glass px-6 py-4 flex justify-between items-center">
+        <div class="text-2xl font-bold tracking-tighter">TAPPAV</div>
+        <div class="hidden md:flex space-x-10 text-xs uppercase tracking-[0.2em] font-medium text-gray-400">
+            <a href="index.html" class="text-white">Home</a>
+            <a href="#categories" class="hover:text-white transition">Collections</a>
+            <a href="product.html" class="hover:text-white transition">Epson Projectors</a>
+            <a href="#brands" class="hover:text-white transition">Partners</a>
+        </div>
+        <a href="mailto:info@tappav.com" class="bg-white text-black px-6 py-2 text-xs font-bold uppercase hover:bg-gray-200 transition">Get a Quote</a>
+    </nav>
+
+    <section class="h-screen flex items-center justify-center text-center px-4 hero-bg">
+        <div class="max-w-4xl">
+            <span class="text-blue-500 uppercase tracking-[0.3em] text-[10px] font-bold mb-4 block">Engineered for Excellence</span>
+            <h1 class="text-5xl md:text-8xl font-bold mb-8 leading-tight">Beyond High <br><span class="italic font-light">Definition.</span></h1>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="product.html" class="bg-white text-black px-10 py-4 rounded-sm font-bold uppercase text-xs tracking-widest hover:scale-105 transition">Explore Epson</a>
+                <a href="#categories" class="border border-white/20 px-10 py-4 rounded-sm font-bold uppercase text-xs tracking-widest hover:bg-white/10 transition">View Collections</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="brands" class="py-20 border-b border-white/5">
+        <div class="container mx-auto px-6 flex flex-wrap justify-between items-center gap-8 opacity-40 grayscale">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Epson_logo.svg/1200px-Epson_logo.svg.png" class="h-6" alt="Epson">
+            <span class="text-xl font-bold">SONY</span>
+            <span class="text-xl font-bold">DENON</span>
+            <span class="text-xl font-bold">MARANTZ</span>
+            <span class="text-xl font-bold">KEF</span>
+        </div>
+    </section>
+
+    <section id="categories" class="py-24 container mx-auto px-6">
+        <h2 class="text-xs uppercase tracking-[0.3em] text-gray-500 mb-12">Expert Curation</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="group relative h-[500px] overflow-hidden rounded-sm">
+                <img src="https://images.unsplash.com/photo-1545127398-14699f92334b?q=80&w=1935&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                <div class="absolute bottom-10 left-10">
+                    <h3 class="text-2xl font-bold">Laser Projection</h3>
+                    <a href="product.html" class="text-xs uppercase tracking-widest text-blue-400 mt-2 block">View All</a>
+                </div>
+            </div>
+            </div>
+    </section>
+</body>
+</html>
